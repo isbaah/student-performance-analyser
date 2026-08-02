@@ -1,0 +1,35 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.venv/
+venv/
+env/
+build/
+dist/
+
+# Streamlit secrets
+.streamlit/secrets.toml
+
+# Uploaded / exported data (never persisted, but keep any accidental local artefacts out of git)
+uploads/
+exports/
+*.xlsx
+!sample_data/.gitkeep
+!tests/fixtures/**/*.xlsx
+
+# Real local fixtures (private pupil data) - keep out of a public repo
+sample_data/*.xlsx
+sample_data/*.xls
+data/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+
+# Misc scratch
+*.output
+scratch_*

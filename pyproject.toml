@@ -1,0 +1,13 @@
+[project]
+name = "student-performance-analyser"
+version = "0.1.0"
+description = "A stateless Streamlit MVP that helps a teacher combine term result workbooks into class and student performance dashboards."
+requires-python = ">=3.11"
+readme = "README.md"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]
+
+[tool.setuptools.packages.find]
+where = ["src"]
